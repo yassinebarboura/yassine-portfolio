@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yassine Barboura portfolio</title>
+<meta name="description" content="Yassine Barboura, cybersecurity master's student in Tunisia. Projects in incident response, high-availability cloud and multi-site networks, with CV and contact details.">
+<link rel="canonical" href="https://yassine-portfolio-rho.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yassine Barboura">
+<meta property="og:description" content="Cybersecurity master's student working on cloud, DevOps and network infrastructure.">
+<meta property="og:url" content="https://yassine-portfolio-rho.vercel.app/">
+<meta property="og:image" content="https://yassine-portfolio-rho.vercel.app/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#00463c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300463c'/%3E%3Cpath d='M0 21h12l9-10h11' fill='none' stroke='%23e6f5c8' stroke-width='4'/%3E%3Ccircle cx='16.5' cy='16' r='5' fill='%2300463c' stroke='%23e6f5c8' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--green:#00463c;--lime:#e6f5c8;--gut:max(5vw,16px,calc((100vw - 1240px)/2));
+  --bg:#fff;--field:#e6f5c8;--ink:#0c2420;--soft:#435b55;--rule:#c3d2cc;--line:#00463c;--before:#e8503a;--after:#00463c}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0a1512;--field:#10271f;--ink:#eaf4ee;--soft:#a9c0b8;--rule:#2a473e;--line:#e6f5c8;--before:#f0644e;--after:#e6f5c8}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0a1512;--field:#10271f;--ink:#eaf4ee;--soft:#a9c0b8;--rule:#2a473e;--line:#e6f5c8;--before:#f0644e;--after:#e6f5c8}
+
+*,::before,::after{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:77px;-webkit-text-size-adjust:100%}
+article[id],li[id]{scroll-margin-top:28px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,figcaption{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;letter-spacing:.003em;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5vw,52px)}
+h2{font-size:clamp(32px,4vw,44px)}
+h3{font-size:clamp(21px,2.1vw,26px);line-height:1.18}
+p{margin:0;max-width:60ch}
+ul,ol{list-style:none;margin:0;padding:0}
+a{color:inherit;text-decoration-thickness:2px;text-underline-offset:.22em}
+main a:hover{text-decoration-thickness:4px}
+:focus-visible{outline:3px solid var(--before);outline-offset:3px}
+.skip{position:absolute;left:-999px;z-index:9;background:var(--lime);color:var(--green);padding:12px 18px}
+.skip:focus{left:8px;top:8px}
+
+/* First screen */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,43%);min-height:clamp(430px,calc(100vh - 78px),640px);background:var(--green);color:#fff}
+.who{align-self:center;padding:40px clamp(20px,4vw,60px) 44px var(--gut)}
+.lead{margin-top:18px;font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:36ch;color:#d9ebe1}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 18px;border:2px solid #6fa394;border-radius:6px;color:#fff;font-weight:600;font-size:16px;text-decoration:none}
+.btn:hover{border-color:var(--lime);background:#0b5a4d}
+.btn.main{background:var(--lime);border-color:var(--lime);color:var(--green)}
+.btn.main:hover{background:#fff;border-color:#fff}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.pic{position:relative}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:46% 22%}
+
+/* The route: every section is a stop */
+nav{position:sticky;top:0;z-index:5;background:var(--green);color:#fff}
+nav div{position:relative;display:flex;justify-content:space-between;padding:0 var(--gut)}
+nav div::before{content:"";position:absolute;left:0;right:0;top:20px;height:4px;background:var(--lime)}
+nav a{position:relative;padding:40px 0 14px;font-weight:600;font-size:16px;line-height:24px;text-decoration:none}
+nav a::before{content:"";position:absolute;left:50%;top:9px;width:26px;height:26px;margin-left:-13px;border:4px solid var(--lime);border-radius:50%;background:var(--green)}
+nav a:hover::before{background:#3d7f6f}
+nav a[aria-current]::before{background:var(--lime)}
+nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px}
+
+/* Bands */
+.band{--here:var(--bg);background:var(--here);padding:clamp(46px,6vw,88px) var(--gut)}
+.field{--here:var(--field)}
+.soft{color:var(--soft)}
+h2+*{margin-top:clamp(24px,3vw,40px)}
+h3+p{margin-top:10px}
+p+p{margin-top:12px}
+
+/* A line with stops, used by every project */
+.line{container-type:inline-size}
+.stops{display:flex}
+.stops li{position:relative;flex:1 1 0;padding:38px 18px 0 0;font-size:16px;line-height:1.4}
+.stops li::before{content:"";position:absolute;left:13px;right:-13px;top:11px;height:4px;background:var(--line)}
+.stops li:last-child::before{display:none}
+.stops li::after{content:"";position:absolute;left:0;top:0;width:26px;height:26px;border:4px solid var(--line);border-radius:50%;background:var(--here)}
+.stops b{display:block}
+.stops span{color:var(--soft)}
+@container(max-width:500px){
+  .stops{display:block}
+  .stops li{padding:1px 0 20px 42px}
+  .stops li:last-child{padding-bottom:0}
+  .stops li::before{left:11px;right:auto;top:13px;bottom:-13px;width:4px;height:auto}
+}
+
+/* PIRAI */
+.pirai{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(30px,4vw,52px) clamp(30px,6vw,90px)}
+.pirai h3{font-size:clamp(28px,3.2vw,38px);line-height:1.08}
+.pirai .line{grid-column:1/-1}
+figure{margin:0}
+figcaption{font-size:clamp(20px,2vw,24px);line-height:1.2}
+.bars{margin-top:22px}
+.bars h4{margin:20px 0 6px;font-size:16px;font-weight:600}
+.bar{display:flex;align-items:center;gap:10px;max-width:none;margin:0 0 4px;font-size:16px}
+.bar span{flex:0 0 5.7rem;color:var(--soft)}
+.bar i{flex:none;height:22px;width:calc((100% - 5.7rem - 4.6rem - 20px)*var(--v)/100);min-width:4px;border-radius:0 4px 4px 0;background:var(--before)}
+.bar.now i{background:var(--after)}
+.bar b{font-weight:600;white-space:nowrap}
+
+/* Other projects */
+.row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:26px clamp(30px,6vw,90px);padding:clamp(28px,3.4vw,46px) 0;border-top:2px solid var(--rule)}
+.row:first-child{border-top:0;padding-top:0}
+.row:last-child{padding-bottom:0}
+.row .line{padding-top:4px}
+@media(prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
+  article:target h3,li:target h3{animation:here 1.8s ease-out}
+  @keyframes here{0%,40%{background:var(--before);color:#fff;box-shadow:0 0 0 8px var(--before)}}
+}
+
+/* Experience */
+.time li{position:relative;display:grid;grid-template-columns:11rem minmax(0,1fr);gap:4px 30px;padding:0 0 36px 46px}
+.time li:last-child{padding-bottom:0}
+.time li::before{content:"";position:absolute;left:11px;top:14px;bottom:-14px;width:4px;background:var(--line)}
+.time li:last-child::before{display:none}
+.time li::after{content:"";position:absolute;left:0;top:1px;width:26px;height:26px;border:4px solid var(--line);border-radius:50%;background:var(--here)}
+.time time{color:var(--soft);line-height:28px}
+
+/* Skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(28px,4vw,60px)}
+.skills h3{font-size:20px;padding-top:16px;border-top:4px solid var(--line)}
+.skills ul{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:10px}
+.skills li,.time a{padding:2px 0}
+.skills a,.time a{display:inline-block}
+
+/* Education and languages */
+.two{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px clamp(30px,6vw,90px)}
+.edu li+li{margin-top:28px;padding-top:28px;border-top:2px solid var(--rule)}
+.edu p+h3{margin-top:4px}
+.lang li{display:grid;grid-template-columns:5.5rem auto;align-items:center;justify-content:start;gap:2px 20px}
+.lang li+li{margin-top:20px}
+.lang b{font-size:18px}
+.lv{display:flex;align-items:center}
+.lv i{width:18px;height:18px;border:4px solid var(--line);border-radius:50%;background:var(--here)}
+.lv i+i{margin-left:14px;position:relative}
+.lv i+i::before{content:"";position:absolute;right:14px;top:3px;width:14px;height:4px;background:var(--line)}
+.lv .on{background:var(--line)}
+.lang span:last-child{grid-column:2;color:var(--soft);font-size:16px}
+.note{margin-top:22px;font-size:15px}
+
+/* Contact */
+.end{background:var(--green);color:#fff}
+.end .two{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.end p{color:#d9ebe1}
+.end h2+p{margin-top:16px}
+.end .btn{margin-top:26px}
+.reach a{display:grid;grid-template-columns:6rem minmax(0,1fr) 24px;gap:4px 16px;align-items:center;min-height:68px;padding:12px 0;border-top:2px solid #2b6b5e;text-decoration:none}
+.reach li:last-child a{border-bottom:2px solid #2b6b5e}
+.reach span{color:#a9cdbf}
+.reach b{font-weight:600;font-size:clamp(16px,1.7vw,20px);overflow-wrap:anywhere}
+.reach svg{width:22px;height:22px;stroke:var(--lime);fill:none;stroke-width:3}
+.reach a:hover b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.22em}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:22px var(--gut) 28px;background:var(--green);color:#a9cdbf;font-size:15px}
+
+@media(max-width:860px){
+  .pirai,.row,.two,.end .two{grid-template-columns:minmax(0,1fr)}
+  .skills{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .hero{display:flex;flex-direction:column-reverse;min-height:0}
+  .pic{height:72vw}
+  .pic img{object-position:50% 14%}
+  .who{align-self:stretch;padding:26px var(--gut) 30px}
+  .act{display:grid;grid-template-columns:1fr 1fr}
+  .act .btn{padding:0 8px;white-space:nowrap}
+  html{scroll-padding-top:73px}
+  nav a{font-size:13px;padding-bottom:10px}
+  .time li{grid-template-columns:minmax(0,1fr)}
+  .skills{grid-template-columns:minmax(0,1fr);gap:26px}
+  .reach a{grid-template-columns:minmax(0,1fr) 24px}
+  .reach span{grid-column:1/-1}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yassine Barboura","url":"https://yassine-portfolio-rho.vercel.app/","email":"mailto:barbourayassine45@gmail.com","jobTitle":"Cybersecurity master's student","address":{"@type":"PostalAddress","addressLocality":"Mahdia","addressCountry":"TN"},"sameAs":["https://www.linkedin.com/in/yassine-barboura-517b39325/","https://github.com/yassinebarboura"]}
+</script>
+</head>
+<body id="top">
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="hero">
+  <div class="who">
+    <h1>Yassine Barboura</h1>
+    <p class="lead">Cybersecurity master's student working on cloud, DevOps and network infrastructure. My latest project detects incidents in containers and fixes them automatically.</p>
+    <div class="act">
+      <a class="btn main" href="YassineBarboura-CV.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v8h5l-7 7-7-7h5zM4 19h16v3H4z"/></svg>Download CV</a>
+      <a class="btn" href="mailto:barbourayassine45@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v1.8l-10 6.6L2 6.8zm0 4.3 10 6.5 10-6.5V19H2z"/></svg>Email</a>
+      <a class="btn" href="https://www.linkedin.com/in/yassine-barboura-517b39325/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4v12H3zm2-6.2a2.3 2.3 0 1 1 0 4.6 2.3 2.3 0 0 1 0-4.6zM9.5 9h3.8v1.7c.6-1.1 2-2 4-2 3.6 0 4.7 2.2 4.7 5.6V21h-4v-6c0-1.7-.5-2.8-2.1-2.8-1.7 0-2.4 1.2-2.4 2.9V21h-4z"/></svg>LinkedIn</a>
+      <a class="btn" href="https://github.com/yassinebarboura"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5A10.5 10.5 0 0 0 8.7 22c.5.1.7-.2.7-.5v-2c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.5-1.2-1.5-1-.7 0-.7 0-.7 1.1.1 1.6 1.1 1.6 1.1 1 1.6 2.5 1.2 3.1.9.1-.7.4-1.2.7-1.5-2.3-.2-4.8-1.1-4.8-5.1 0-1.2.4-2.1 1.1-2.8-.1-.3-.5-1.4.1-2.8 0 0 .9-.3 2.9 1a10 10 0 0 1 5.2 0c2-1.3 2.9-1 2.9-1 .6 1.4.2 2.5.1 2.8.7.700 1.1 1.7 1.1 2.8 0 4-2.5 4.9-4.8 5.1.4.3.7 1 .7 2v2.9c0 .3.2.6.700.5A10.5 10.5 0 0 0 12 1.5z"/></svg>GitHub</a>
+    </div>
+  </div>
+  <div class="pic"><img src="photo.jpg" width="1200" height="1247" alt="Yassine Barboura, in a dark suit and tie"></div>
+</header>
+
+<nav aria-label="Page sections"><div>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<main>
+<section id="projects">
+  <div class="band field">
+    <h2>Projects</h2>
+    <article class="pirai" id="pirai">
+      <div>
+        <h3>PIRAI, automated incident response</h3>
+        <p>The Intelligent Adaptive Incident Response Platform looks after containerized environments. I designed and built it in 2026, during my final-year internship at MAPS-IT SARL.</p>
+        <p class="soft">Built with Docker, ELK Stack, Python, Flask, n8n and Keycloak.</p>
+      </div>
+      <figure>
+        <figcaption>30 times faster to detect an incident, 77 times faster to recover from it</figcaption>
+        <div class="bars">
+          <h4>Mean time to detect (MTTD)</h4>
+          <p class="bar"><span>Before</span><i style="--v:33.33"></i><b>15 min</b></p>
+          <p class="bar now"><span>With PIRAI</span><i style="--v:1.11"></i><b>30 s</b></p>
+          <h4>Mean time to recover (MTTR)</h4>
+          <p class="bar"><span>Before</span><i style="--v:100"></i><b>45 min</b></p>
+          <p class="bar now"><span>With PIRAI</span><i style="--v:1.3"></i><b>35 s</b></p>
+        </div>
+      </figure>
+      <div class="line"><ol class="stops">
+        <li><b>Watch</b><span>how the containers behave</span></li>
+        <li><b>Detect</b><span>behavior that is not normal</span></li>
+        <li><b>Decide</b><span>on a response, using AI</span></li>
+        <li><b>Fix</b><span>the incident automatically</span></li>
+      </ol></div>
+    </article>
+  </div>
+
+  <div class="band">
+    <article class="row" id="datacenter">
+      <div>
+        <h3>Cloud data center with high availability</h3>
+        <p>A virtualization platform I designed and deployed so that virtual machines and containers stay online if a node fails.</p>
+      </div>
+      <div class="line"><ol class="stops">
+        <li><b>HAProxy</b><span>load balancing</span></li>
+        <li><b>Proxmox</b><span>virtual machines and containers</span></li>
+        <li><b>Grafana, Prometheus</b><span>monitoring</span></li>
+      </ol></div>
+    </article>
+
+    <article class="row" id="visionbio">
+      <div>
+        <h3>Multi-site network for Vision Bio</h3>
+        <p>One network across three sites, modeled in GNS3. VLANs separate the traffic, FortiGate and a VPN secure it, and VoIP and Zabbix monitoring run across it.</p>
+      </div>
+      <div class="line"><ol class="stops">
+        <li><b>Tunis</b></li>
+        <li><b>Sousse</b></li>
+        <li><b>France</b></li>
+      </ol></div>
+    </article>
+
+    <article class="row" id="chat">
+      <div>
+        <h3>Real-time chat application</h3>
+        <p>A Python web app from my internship at Dice Studios. I wrote the backend, deployed it on Linux and simulated the network setup in GNS3.</p>
+      </div>
+      <div class="line"><ol class="stops">
+        <li><b>Nginx</b><span>reverse proxy</span></li>
+        <li><b>Flask, PyWebIO</b><span>the application</span></li>
+        <li><b>asyncio</b><span>live messages</span></li>
+      </ol></div>
+    </article>
+
+    <article class="row" id="rabies">
+      <div>
+        <h3>Rabies awareness website</h3>
+        <p>A website that teaches people about rabies, developed during the MentorNations Bootcamp in 2024.</p>
+      </div>
+      <div class="line"><ol class="stops">
+        <li><b>React.js</b><span>the interface</span></li>
+        <li><b>Firebase</b><span>sign-in, real-time data and hosting</span></li>
+      </ol></div>
+    </article>
+  </div>
+</section>
+
+<section class="band field" id="experience">
+  <h2>Experience</h2>
+  <ol class="time">
+    <li><time>Feb to Jun 2026</time><div><h3>Final-year project intern, MAPS-IT SARL</h3><p>Designed and built an incident response platform. <a href="#pirai">See PIRAI</a></p></div></li>
+    <li><time>2025</time><div><h3>DevOps intern, Dice Studios</h3><p>Built and deployed a chat application. <a href="#chat">See the project</a></p></div></li>
+    <li><time>2024</time><div><h3>Participant, MentorNations Bootcamp</h3><p>Developed an awareness website. <a href="#rabies">See the project</a></p></div></li>
+    <li id="rinc"><time>Jan to Feb 2024</time><div><h3>Web developer intern, RINC Technologies</h3><p>Built a CRUD application with PHP and MySQL, from the user interface to performance tuning.</p></div></li>
+  </ol>
+</section>
+
+<section class="band" id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Cloud and virtualization</h3><ul><li><a href="#datacenter">Proxmox</a></li><li><a href="#pirai">Docker</a></li><li><a href="#datacenter">HAProxy</a></li><li>Azure</li></ul></div>
+    <div><h3>Security and monitoring</h3><ul><li><a href="#pirai">ELK Stack</a></li><li><a href="#pirai">Keycloak</a></li><li><a href="#visionbio">FortiGate</a></li><li><a href="#datacenter">Grafana</a></li><li><a href="#datacenter">Prometheus</a></li><li><a href="#visionbio">Zabbix</a></li></ul></div>
+    <div><h3>Networking</h3><ul><li><a href="#visionbio">VLAN</a></li><li><a href="#visionbio">Routing</a></li><li><a href="#visionbio">VPN</a></li><li><a href="#visionbio">VoIP</a></li><li><a href="#visionbio">GNS3</a></li><li>Cisco Packet Tracer</li><li>eNSP</li></ul></div>
+    <div><h3>Systems and automation</h3><ul><li><a href="#chat">Linux (Ubuntu, Debian)</a></li><li><a href="#chat">Nginx</a></li><li><a href="#pirai">n8n</a></li><li>Windows Server</li></ul></div>
+    <div><h3>Programming</h3><ul><li><a href="#pirai">Python</a></li><li><a href="#rinc">PHP</a></li><li><a href="#rabies">JavaScript</a></li><li><a href="#rinc">SQL</a></li><li>HTML</li><li>CSS</li></ul></div>
+    <div><h3>Frameworks and databases</h3><ul><li><a href="#pirai">Flask</a></li><li><a href="#rabies">React.js</a></li><li><a href="#chat">PyWebIO</a></li><li><a href="#rabies">Firebase</a></li><li><a href="#rinc">MySQL</a></li><li>Oracle</li></ul></div>
+  </div>
+  <p class="note soft">Click an underlined skill to see where I used it.</p>
+</section>
+
+<section class="band field" id="education">
+  <div class="two">
+    <div>
+      <h2>Education</h2>
+      <ol class="edu">
+        <li><p class="soft">2026 to present</p><h3>Master's degree in cybersecurity</h3><p>Higher Institute of Technological Studies of Sfax (ISET Sfax), Tunisia</p></li>
+        <li><p class="soft">2023 to 2026</p><h3>Bachelor's degree in information technologies</h3><p>Computer Networks and Services (RSI), Higher Institute of Technological Studies of Mahdia (ISET Mahdia), Tunisia</p></li>
+      </ol>
+    </div>
+    <div>
+      <h2>Languages</h2>
+      <ul class="lang">
+        <li><b>Arabic</b><span class="lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><span>Native</span></li>
+        <li><b>English</b><span class="lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>B2, IELTS Academic 6.5 overall</span></li>
+        <li><b>French</b><span class="lv" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span><span>B2</span></li>
+      </ul>
+      <p class="note soft">The stops go from A1 to C2, the European language scale.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band end" id="contact">
+  <div class="two">
+    <div>
+      <h2>Contact</h2>
+      <p>Write, call or connect. I am based in Mahdia, Tunisia.</p>
+      <a class="btn main" href="YassineBarboura-CV.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v8h5l-7 7-7-7h5zM4 19h16v3H4z"/></svg>Download CV</a>
+    </div>
+    <ul class="reach">
+      <li><a href="mailto:barbourayassine45@gmail.com"><span>Email</span><b>barbourayassine45@gmail.com</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="tel:+21620314939"><span>Phone</span><b>+216 20 314 939</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="https://www.linkedin.com/in/yassine-barboura-517b39325/"><span>LinkedIn</span><b>linkedin.com/in/yassine-barboura-517b39325</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+      <li><a href="https://github.com/yassinebarboura"><span>GitHub</span><b>github.com/yassinebarboura</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer><span>Yassine Barboura</span><a href="#top">Back to top</a></footer>
+
+<script>
+{
+  // Mark the stop for the section on screen
+  const stops = [...document.querySelectorAll('nav a')];
+  const sections = stops.map(a => document.querySelector(a.hash));
+  const box = s => s.getBoundingClientRect();
+  const mark = () => {
+    let here = sections.filter(s => box(s).top < innerHeight * .45).at(-1);
+    // At the bottom of the page: the stop that was clicked if it is on screen, otherwise the last one
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4)
+      here = sections.find(s => '#' + s.id === location.hash && box(s).bottom > 100) || sections.at(-1);
+    stops.forEach((a, i) => sections[i] === here ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  };
+  ['scroll', 'resize', 'hashchange'].forEach(e => addEventListener(e, mark, {passive: true}));
+  mark();
+}
+</script>
+</body>
+</html>
